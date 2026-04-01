@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Attention Manager</string>
+    <key>CFBundleDisplayName</key>
+    <string>注意力管理器</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.attentionmanager.app</string>
+    <key>CFBundleVersion</key>
+    <string>0.1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleExecutable</key>
+    <string>AttentionManager</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2025 HHP. All rights reserved.</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+    </dict>
+    <!-- 隐藏 Dock 图标 -->
+    <key>LSUIElement</key>
+    <true/>
+    <!-- 支持 macOS 14.0+ -->
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <!-- App Sandbox (可选，如果发布可能需要) -->
+    <!--
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    -->
+</dict>
+</plist>

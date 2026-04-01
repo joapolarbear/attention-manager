@@ -1,0 +1,45 @@
+# Xcode
+#
+# gitignore template for Xcode projects
+# https://github.com/github/gitignore
+
+## Build generated
+build/
+DerivedData/
+*.bworkspace
+*.xcworkspace
+**/*.xcodeproj/*
+!**/*.xcodeproj/project.pbxproj
+!**/*.xcodeproj/xcshareddata/
+!**/*.xcodeproj/xcshareddata/WorkspaceSettings.xcsettings
+
+# CocoaPods - https://guides.cocoapods.org/using/award.html#keep-your-podfile-out-of-source-control
+Pods/
+
+# Carthage - https://github.com/Carthage/Carthage
+Carthage/Build
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode 15+
+**/.xcode/
+
+# Archives
+*.xcarchive
+
+# customer data
+*.mobileprovision
+
+# Brewfile
+ Brewfile.lock
+
+# Maven
+gen/
